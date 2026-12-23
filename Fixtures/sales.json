@@ -1,0 +1,38 @@
+{
+  "period": "December 2026",
+  "customer": {
+    "name": "Alpine Retail"
+  },
+  "orders": [
+    {
+      "product": "Consulting",
+      "region": "Europe",
+      "quantity": 8,
+      "unitPrice": 125
+    },
+    {
+      "product": "Training",
+      "region": "North America",
+      "quantity": 3,
+      "unitPrice": 175
+    },
+    {
+      "product": "Support",
+      "region": "Europe",
+      "quantity": 12,
+      "unitPrice": 45
+    },
+    {
+      "product": "Hosting",
+      "region": "Asia Pacific",
+      "quantity": 24,
+      "unitPrice": 15
+    },
+    {
+      "product": "Design",
+      "region": "North America",
+      "quantity": 6,
+      "unitPrice": 95
+    }
+  ]
+}

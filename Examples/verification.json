@@ -1,0 +1,20 @@
+{
+  "Passed": true,
+  "Package": "TXTextControl.TXSheetControl.Server",
+  "Version": "2.0.0",
+  "Checks": [
+    "Generated XLSX reopens without import warnings",
+    "Worksheet count is retained",
+    "Worksheet name is retained",
+    "PDF is a nonempty PDF document",
+    "Original template is unchanged",
+    "Every JSON record maps to a repeated detail row",
+    "Nested header binding is applied",
+    "Total formula expands with the detail rows",
+    "Merged formatting is retained",
+    "Native report output reopens with its total",
+    "Native template retains its repeating block",
+    "Merge reports no formula errors"
+  ],
+  "Count": 12
+}

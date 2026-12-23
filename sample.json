@@ -1,0 +1,10 @@
+{
+  "key": "05-json",
+  "date": "2026-12-27",
+  "slot": "a",
+  "title": "How to Generate Excel Reports from JSON in C# .NET",
+  "slug": "generate-excel-reports-from-json-csharp",
+  "project": "JsonExcelReporting",
+  "repository": "TXSheetControl.CSharp.JsonExcelReporting",
+  "featured": true
+}

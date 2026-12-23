@@ -1,0 +1,6 @@
+{
+  "Producer": "TX Sheet Control 2.0.0 public .NET API",
+  "Method": "Workflow.CreateFixtureAsync",
+  "Template": "sales-template.txwb",
+  "RepeatRange": "A8:E8"
+}

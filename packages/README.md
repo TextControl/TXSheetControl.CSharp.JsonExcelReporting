@@ -1,0 +1,1 @@
+Copy the TX Sheet Control 2.0.0 NuGet packages from your licensed download here, or replace NuGet.Config with your account-provided private feed configuration. Package archives and credentials must remain outside source control.

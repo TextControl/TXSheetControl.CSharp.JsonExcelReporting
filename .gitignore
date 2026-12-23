@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+packages/*.nupkg
+*.license
+.env*
+Output/
+TestResults/
